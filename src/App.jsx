@@ -3,6 +3,8 @@ import './App.css'
 import { EventHandling } from './EventHandling'
 import { UseState } from './hooks/UseState'
 import { ToggleSwitch } from './hooks/ToggleSwitch'
+import { UseStateChallenge } from './hooks/UseStateChallenge'
+import { UseStateCounterChallange } from './hooks/UseStateCounterChallange'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,7 +17,12 @@ function App() {
       {/* <EventHandling />
        */}
        {/* <UseState /> */}
-       <ToggleSwitch />
+        <h1 className='text-black'>hey</h1>
+       {/* <ToggleSwitch /> */}
+       {/* <UseStateChallenge /> */}
+       <UseStateCounterChallange />
+      
+      
     </div>
   )
 }
